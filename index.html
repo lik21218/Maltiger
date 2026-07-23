@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- Внутри <head> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+
+<!-- Аудио плеер (добавлен атрибут loop для зацикливания, если нужно) -->
+<audio id="myAudio2" src="images/01.mp3" preload="auto" loop></audio>
+
+<!-- Кнопки управления с правильными классами и вызовом JS-функций -->
+<button class="audio-toggle" id="audioToggleBtn" onclick="toggleAudio()">
+    <span>AUDIO</span>
+</button>
+
+
+
+
+<div class="video-container">
+    <video autoplay muted loop playsinline class="video-background">
+        <source src="images/bg.mp4" type="video/mp4">
+    </video>
+</div>
+
+
+
+    <div class="wrapper">
+
+       <div class="sliderbig">
+
+      <div class="sliderbig__item">
+        <img src="images/big/1.jpg" alt="Описание изображения 1" />
+      </div>
+
+      <div class="sliderbig__item">
+        <img src="images/big/2.jpg" alt="Описание изображения 2" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/3.jpg" alt="Описание изображения 3" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/4.jpg" alt="Описание изображения 4" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/5.jpg" alt="Описание изображения 5" />
+      </div>
+      
+      <div class="sliderbig__item">
+        <img src="images/big/6.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/7.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/8.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/9.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/10.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/11.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/12.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/13.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/14.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="sliderbig__item">
+        <img src="images/big/15.jpg" alt="Описание изображения 5" />
+      </div>
+      
+
+    </div>
+
+
+
+    <div class="slider">
+      <div class="slider__item">
+        <img src="images/small/1.jpg" alt="Описание изображения 1" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/2.jpg" alt="Описание изображения 2" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/3.jpg" alt="Описание изображения 3" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/4.jpg" alt="Описание изображения 4" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/5.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/6.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/7.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/8.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/9.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/10.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/11.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/12.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/13.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/14.jpg" alt="Описание изображения 5" />
+      </div>
+      <div class="slider__item">
+        <img src="images/small/15.jpg" alt="Описание изображения 5" />
+      </div>
+      
+    </div>
+    </div>
+
+  
+  <!-- Подключение jQuery и Slick Slider JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="script.js"></script>
+  
+  </body>
+</html>
